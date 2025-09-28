@@ -9,7 +9,3 @@ export const makeButton = (text: string, onclick: () => void, enabled = true) =>
     btn.onclick = onclick;
     return btn;
 }
-
-export const makeButtonGroup = <g>(types: g[]) => {
-    
-}
